@@ -1,0 +1,136 @@
+/* Basic reset and fonts */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #f9f9f9;
+  color: #333;
+  line-height: 1.6;
+}
+
+header {
+  background-color: #0077cc;
+  color: white;
+  padding: 20px 0;
+  text-align: center;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2rem;
+}
+
+nav {
+  background-color: #005fa3;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding: 10px 0;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 1rem;
+  padding: 6px 12px;
+  border-radius: 4px;
+  transition: background-color 0.3s;
+}
+
+nav a:hover {
+  background-color: #ffc107;
+  color: #333;
+}
+
+.container {
+  max-width: 900px;
+  margin: 20px auto;
+  padding: 0 15px;
+}
+
+section {
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 0 8px rgba(0,0,0,0.1);
+  padding: 20px;
+  margin-bottom: 30px;
+}
+
+section h2 {
+  color: #0077cc;
+  margin-bottom: 15px;
+  border-bottom: 2px solid #0077cc;
+  padding-bottom: 5px;
+}
+
+/* About Section */
+#about p {
+  font-size: 1.1rem;
+  max-width: 800px;
+  margin: 10px 0 0;
+}
+
+/* Courses Section */
+ul.courses-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+ul.courses-list li {
+  margin-bottom: 20px;
+  border-left: 4px solid #0077cc;
+  padding-left: 12px;
+}
+
+ul.courses-list li a {
+  font-size: 1.2rem;
+  color: #0077cc;
+  font-weight: 700;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+ul.courses-list li a:hover {
+  color: #ffc107;
+  text-decoration: underline;
+}
+
+ul.courses-list li p {
+  margin: 5px 0 0;
+  color: #555;
+  font-size: 1rem;
+}
+
+/* Announcements */
+ul.announcements-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+ul.announcements-list li {
+  margin-bottom: 15px;
+  background: #e9f5ff;
+  border-left: 5px solid #0077cc;
+  padding: 10px 15px;
+  font-size: 1rem;
+  color: #004a8f;
+  border-radius: 4px;
+}
+
+ul.announcements-list li strong {
+  display: block;
+  font-weight: 700;
+  margin-bottom: 5px;
+  color: #005fa3;
+}
+
+footer {
+  background-color: #0077cc;
+  color: white;
+  text-align: center;
+  padding: 15px 0;
+  font-size: 0.9rem;
+}
